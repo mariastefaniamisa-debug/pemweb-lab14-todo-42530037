@@ -7,7 +7,7 @@ Node.js, Express, MySQL, mysql2, dotenv, HTML, CSS, Vanilla JavaScript ES6+.
 
 ## Struktur
 ```text
-pemweb-lab14-todo-[NIM]/
+pemweb-lab14-todo-42530037/
 ├── config/database.js
 ├── public/index.html
 ├── public/css/style.css
@@ -54,6 +54,3 @@ Penanda tenggat waktu pintar (Overdue Highlight): tugas belum selesai dengan `du
 - `textContent`, `createElement`, dan `DocumentFragment` menghindari injeksi HTML.
 - Event Delegation digunakan pada daftar tugas.
 - Tombol submit dinonaktifkan selama request berlangsung.
-
-## Catatan
-Nama folder/repository akhir harus disesuaikan menjadi `pemweb-lab14-todo-[NIM]`. Jangan mengunggah `.env` atau `node_modules/` ke GitHub.
